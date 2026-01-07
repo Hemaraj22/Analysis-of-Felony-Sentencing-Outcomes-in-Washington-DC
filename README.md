@@ -1,0 +1,2 @@
+# Analysis-of-Felony-Sentencing-Outcomes-in-Washington-DC
+This project analyzes felony sentencing outcomes in Washington, DC using 24,000+ records from the 2017 DC Felony Sentences dataset. Using Python, Pandas, and Scikit-learn, data cleaning, EDA, feature engineering, and regression modeling were performed. Random Forest outperformed Linear Regression, showing offense severity as the dominant predictor.
