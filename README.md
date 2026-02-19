@@ -16,29 +16,6 @@ Scikit-learn: Machine learning models (Random Forest, Linear Regression)
 Matplotlib & Seaborn: Data visualization
 Jupyter Notebook: Interactive development environment
 
-📁 Project Structure
-felony-sentencing-analysis/
-│
-├── data/
-│   └── dc_felony_sentences_2017.csv    # Raw dataset
-│
-├── notebooks/
-│   ├── 01_data_cleaning.ipynb          # Data preprocessing
-│   ├── 02_exploratory_analysis.ipynb   # EDA and visualizations
-│   └── 03_modeling.ipynb               # Model training and evaluation
-│
-├── src/
-│   ├── data_preprocessing.py           # Data cleaning functions
-│   ├── feature_engineering.py          # Feature creation
-│   └── model_training.py               # Model implementation
-│
-├── results/
-│   ├── visualizations/                 # Generated plots
-│   └── model_metrics.csv               # Performance metrics
-│
-├── requirements.txt                     # Python dependencies
-└── README.md                           # Project documentation
-
 🚀 Getting Started
 Prerequisites
 Ensure you have Python 3.8 or higher installed on your system.
